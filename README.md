@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Download for Mac, Windows and Linux</b></a>
+  <a href="https://apps.apple.com/app/id6846124973"><b>iPhone and iPad: App Store</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Download for Mac, Windows and Linux</b></a>
   &nbsp;·&nbsp; <a href="#italiano">Italiano</a>
 </p>
 
@@ -40,7 +41,7 @@
 
 ## Get started in 3 steps
 
-1. **Install Aerios on your phone or tablet** (iPhone, iPad or Android) and open it.
+1. **Install Aerios on your phone or tablet** and open it: iPhone and iPad from the [App Store](https://apps.apple.com/app/id6846124973), Android soon on Google Play.
 2. **Install Aerios on your computer** from the [download page](https://github.com/kikoz85/Aerios/releases/latest).
 3. **Connect**: the computer finds the phone on your Wi-Fi by itself. Enter the PIN shown on the phone, confirm, done.
 
@@ -90,7 +91,7 @@ button or Siri.
   iPhone, iPad e Android · Mac, Windows e Linux · Gratis, senza pubblicità
 </p>
 
-<p align="center"><a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Scarica per Mac, Windows e Linux</b></a></p>
+<p align="center"><a href="https://apps.apple.com/app/id6846124973"><b>iPhone e iPad: App Store</b></a> &nbsp;·&nbsp; <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Scarica per Mac, Windows e Linux</b></a></p>
 
 ![Il tuo telefono come una scrivania sul computer](docs/web-desktop.jpg)
 
@@ -118,7 +119,7 @@ button or Siri.
 
 ## Inizia in 3 passi
 
-1. **Installa Aerios sul telefono o tablet** (iPhone, iPad o Android) e aprila.
+1. **Installa Aerios sul telefono o tablet** e aprila: iPhone e iPad dall'[App Store](https://apps.apple.com/app/id6846124973), Android presto su Google Play.
 2. **Installa Aerios sul computer** dalla [pagina di download](https://github.com/kikoz85/Aerios/releases/latest).
 3. **Collegati**: il computer trova da solo il telefono nella tua Wi-Fi. Inserisci il PIN mostrato sul telefono, conferma, fatto.
 
