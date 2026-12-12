@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://apps.apple.com/app/id6846124973"><b>iPhone and iPad: App Store</b></a>
+  &nbsp;·&nbsp; <a href="https://snapcraft.io/aerios"><b>Linux: Snap Store</b></a>
   &nbsp;·&nbsp; <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Download for Mac, Windows and Linux</b></a>
   &nbsp;·&nbsp; <a href="#italiano">Italiano</a>
 </p>
@@ -42,7 +43,7 @@
 ## Get started in 3 steps
 
 1. **Install Aerios on your phone or tablet** and open it: iPhone and iPad from the [App Store](https://apps.apple.com/app/id6846124973), Android soon on Google Play.
-2. **Install Aerios on your computer** from the [download page](https://github.com/kikoz85/Aerios/releases/latest).
+2. **Install Aerios on your computer**: Linux from the [Snap Store](https://snapcraft.io/aerios) (`sudo snap install aerios`), or Mac, Windows and Linux from the [download page](https://github.com/kikoz85/Aerios/releases/latest).
 3. **Connect**: the computer finds the phone on your Wi-Fi by itself. Enter the PIN shown on the phone, confirm, done.
 
 No computer app? Just type the address shown on the phone into any browser.
@@ -59,6 +60,7 @@ No computer app? Just type the address shown on the phone into any browser.
 | **Mac** (Apple Silicon or Intel) | the file ending in `macos.dmg`, then drag Aerios into Applications |
 | **Windows** (most PCs) | the file ending in `x64-setup.exe` |
 | **Windows on ARM** (e.g. Surface with Snapdragon) | the file ending in `arm64-setup.exe` |
+| **Linux** (any distribution with snap) | install from the [Snap Store](https://snapcraft.io/aerios): `sudo snap install aerios` |
 | **Linux** (Ubuntu, Debian, Mint…) | the `.deb` file (`amd64` for most PCs, `arm64` for ARM computers) |
 | **Linux** (Fedora, openSUSE…) | the `.rpm` file, or the `.AppImage` file for any distribution |
 
@@ -91,7 +93,7 @@ button or Siri.
   iPhone, iPad e Android · Mac, Windows e Linux · Gratis, senza pubblicità
 </p>
 
-<p align="center"><a href="https://apps.apple.com/app/id6846124973"><b>iPhone e iPad: App Store</b></a> &nbsp;·&nbsp; <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Scarica per Mac, Windows e Linux</b></a></p>
+<p align="center"><a href="https://apps.apple.com/app/id6846124973"><b>iPhone e iPad: App Store</b></a> &nbsp;·&nbsp; <a href="https://snapcraft.io/aerios"><b>Linux: Snap Store</b></a> &nbsp;·&nbsp; <a href="https://github.com/kikoz85/Aerios/releases/latest"><b>⬇ Scarica per Mac, Windows e Linux</b></a></p>
 
 ![Il tuo telefono come una scrivania sul computer](docs/web-desktop.jpg)
 
@@ -120,7 +122,7 @@ button or Siri.
 ## Inizia in 3 passi
 
 1. **Installa Aerios sul telefono o tablet** e aprila: iPhone e iPad dall'[App Store](https://apps.apple.com/app/id6846124973), Android presto su Google Play.
-2. **Installa Aerios sul computer** dalla [pagina di download](https://github.com/kikoz85/Aerios/releases/latest).
+2. **Installa Aerios sul computer**: su Linux dallo [Snap Store](https://snapcraft.io/aerios) (`sudo snap install aerios`), oppure per Mac, Windows e Linux dalla [pagina di download](https://github.com/kikoz85/Aerios/releases/latest).
 3. **Collegati**: il computer trova da solo il telefono nella tua Wi-Fi. Inserisci il PIN mostrato sul telefono, conferma, fatto.
 
 Niente app sul computer? Basta scrivere in un browser l'indirizzo mostrato sul telefono.
@@ -137,6 +139,7 @@ Niente app sul computer? Basta scrivere in un browser l'indirizzo mostrato sul t
 | **Mac** (Apple Silicon o Intel) | il file che finisce con `macos.dmg`, poi trascina Aerios in Applicazioni |
 | **Windows** (la maggior parte dei PC) | il file che finisce con `x64-setup.exe` |
 | **Windows su ARM** (ad es. Surface con Snapdragon) | il file che finisce con `arm64-setup.exe` |
+| **Linux** (qualsiasi distribuzione con snap) | installa dallo [Snap Store](https://snapcraft.io/aerios): `sudo snap install aerios` |
 | **Linux** (Ubuntu, Debian, Mint…) | il file `.deb` (`amd64` per la maggior parte dei PC, `arm64` per i computer ARM) |
 | **Linux** (Fedora, openSUSE…) | il file `.rpm`, oppure il file `.AppImage` per qualsiasi distribuzione |
 
